@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نموذج التسجيل الكامل</title>
+</head>
+<body>
+  <header id="top">
+    <nav>
+      <a href="index.html">السيرة الذاتية</a> |
+      <a href="register.html">التسجيل</a> |
+      <a href="thanks.html">صفحة الشكر</a>
+    </nav>
+    <h1>نموذج تسجيل مستخدم جديد</h1>
+    <p>يرجى تعبئة الحقول المطلوبة بدقة. الحقول التي تحمل علامة (*) إلزامية.</p>
+  </header>
+
+  <main>
+    <form action="thanks.html" method="get">
+      <fieldset>
+        <legend>البيانات الأساسية والحساب</legend>
+
+        <label for="full_name">الاسم الكامل (*):</label><br>
+        <input type="text" id="full_name" name="full_name" placeholder="أدخل الاسم بالكامل" required minlength="3" maxlength="60" autofocus><br><br>
+
+        <label for="username">اسم المستخدم (*):</label><br>
+        <input type="text" id="username" name="username" dir="ltr" placeholder="eng_mahmood" pattern="[A-Za-z0-9_]{4,20}" title="من 4 إلى 20 حرفاً إنجليزياً أو رقماً أو شرطة سفلية (_)" required><br><br>
+
+        <label for="email">البريد الإلكتروني (*):</label><br>
+        <input type="email" id="email" name="email" dir="ltr" placeholder="name@example.com" required><br><br>
+
+        <label for="password">كلمة المرور (*):</label><br>
+        <input type="password" id="password" name="password" dir="ltr" placeholder="8 أحرف على الأقل" minlength="8" maxlength="32" required><br><br>
+
+        <label for="phone">رقم الهاتف (*):</label><br>
+        <input type="tel" id="phone" name="phone" dir="ltr" placeholder="059-123-4567" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" title="الصيغة المطلوبة: 059-123-4567" required><br><br>
+
+        <label for="birth_date">تاريخ الميلاد (*):</label><br>
+        <input type="date" id="birth_date" name="birth_date" min="1980-01-01" max="2010-12-31" required><br><br>
+      </fieldset>
+      <br>
+
+      <fieldset>
+        <legend>التخصص ونوع الحساب</legend>
+
+        <label for="role">المجال أو التخصص (*):</label><br>
+        <select id="role" name="role" required>
+          <option value="">-- اختر المجال --</option>
+          <optgroup label="الهندسة والحوسبة">
+            <option value="smart_systems">هندسة النظم الذكية</option>
+            <option value="computer_eng">هندسة الحاسوب</option>
+            <option value="ai_data">الذكاء الاصطناعي والبيانات</option>
+          </optgroup>
+          <optgroup label="مجالات أخرى">
+            <option value="networks">الاتصالات والشبكات</option>
+            <option value="general">تخصص عام</option>
+          </optgroup>
+        </select><br><br>
+
+        <fieldset>
+          <legend>خطة العضوية (*)</legend>
+          <label><input type="radio" name="plan" value="student" required> طالب</label>
+          <label><input type="radio" name="plan" value="researcher"> باحث</label>
+          <label><input type="radio" name="plan" value="professional"> مهندس / ممارس</label>
+        </fieldset>
+        <br>
+      </fieldset>
+      <br>
+
+      <fieldset>
+        <legend>الاهتمامات والتفضيلات</legend>
+
+        <p>الاهتمامات التقنية:</p>
+        <label><input type="checkbox" name="interests" value="ml" checked> تعلم الآلة والتعرف على الأنماط</label><br>
+        <label><input type="checkbox" name="interests" value="embedded"> الأنظمة المدمجة والتحكم</label><br>
+        <label><input type="checkbox" name="interests" value="algorithms"> الخوارزميات وهياكل البيانات</label><br><br>
+
+        <label for="experience_level">مستوى الخبرة التقنية (1 إلى 10):</label><br>
+        <input type="range" id="experience_level" name="experience_level" min="1" max="10" step="1" value="5"><br><br>
+      </fieldset>
+      <br>
+
+      <fieldset>
+        <legend>الملف الشخصي والنبذة</legend>
+
+        <label for="notes">نبذة مختصرة (*):</label><br>
+        <textarea id="notes" name="notes" rows="4" cols="35" placeholder="اكتب نبذة مختصرة عن اهتماماتك..." minlength="10" maxlength="300" required></textarea><br><br>
+
+        <label for="profile_file">رفع صورة أو ملف:</label><br>
+        <input type="file" id="profile_file" name="profile_file" accept="image/*,.pdf"><br><br>
+      </fieldset>
+
+      <button type="submit">إرسال التسجيل</button>
+      <button type="reset">إعادة تعيين</button>
+    </form>
+  </main>
+
+  <footer>
+    <br>
+    <a href="#top">العودة إلى الأعلى</a>
+  </footer>
+</body>
+</html>
